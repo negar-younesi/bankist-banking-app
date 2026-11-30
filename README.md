@@ -2,63 +2,65 @@
 
 A modern, responsive banking application built with Vanilla JavaScript, HTML5, and CSS3.
 
-Bankist is an interactive front-end banking application that simulates real-world banking operations, including money transfers, loan requests, account management, and transaction tracking.
+Bankist simulates essential banking operations through an interactive dashboard, allowing users to manage accounts, transfer money, request loans, and track financial activities.
 
 <p align="center">
 <a href="https://negar-younesi.github.io/bankist-banking-app/">
-<strong>🚀 Live Demo</strong>
+<strong>🚀 LIVE DEMO</strong>
 </a>
 </p>
 
 ✨ Features
-🔐 User Authentication – Login with account-specific usernames and PINs.
-💰 Account Balance – Calculate and display the current account balance.
-💸 Money Transfers – Transfer money between registered accounts.
-🏦 Loan Requests – Request loans with eligibility validation and simulated asynchronous approval.
-📊 Financial Summary – View total income, expenses, and earned interest.
-📋 Transaction History – Display deposits and withdrawals with formatted dates.
-↕️ Transaction Sorting – Sort transactions by amount.
-❌ Account Management – Close an account after credential verification.
-⏱️ Automatic Logout – End the session after five minutes.
-💾 Data Persistence – Store account information using Local Storage.
-🔄 Session Restoration – Restore the logged-in account after refreshing the page.
-📱 Responsive Design – Adapted for desktop, tablet, and mobile screens.
+🔐 User Authentication
+💰 Account Balance Calculation
+💸 Money Transfers Between Accounts
+🏦 Loan Requests with Eligibility Validation
+📊 Income, Expenses, and Interest Summary
+📋 Transaction History
+↕️ Transaction Sorting
+❌ Account Closure
+⏱️ Automatic Logout After 5 Minutes
+💾 Local Storage Data Persistence
+🔄 Session Restoration
+📱 Responsive Design
 🔐 Demo Accounts
 
-Use the following credentials to explore the application:
+Use these credentials to explore the application:
 
-Account Holder Username PIN Currency
-Negra Younesi ny 1111 EUR (€)
-Peyman Salehi ps 2222 USD ($)
+Account Holder	Username	PIN	Currency
+Negra Younesi	ny	1111	EUR (€)
+Peyman Salehi	ps	2222	USD ($)
 
-Note: These are demo credentials intended for testing and educational purposes only.
+Note: These accounts are provided for demonstration purposes only.
 
-🛠️ Technologies
+🛠️ Technologies Used
 HTML5
 CSS3
 JavaScript (ES6+)
 DOM Manipulation
-Array Methods (map, filter, reduce, find, some)
-JavaScript Internationalization API (Intl)
-Local Storage & Session Storage
-Map & Set
-Asynchronous JavaScript (setTimeout, setInterval)
+Array Methods
+Local Storage
+Session Storage
+JavaScript Internationalization API
+Asynchronous JavaScript
+Map and Set
 Responsive Web Design
 🧠 JavaScript Concepts
 
-This project demonstrates practical implementation of:
+This project demonstrates practical knowledge of:
 
 Strict Mode
 Higher-Order Functions
-Arrow Functions and Function Expressions
-Array Methods and Data Processing
-DOM Manipulation and Event Handling
+Arrow Functions
+Array Methods (map, filter, reduce, find, some)
+DOM Manipulation
+Event Handling
 State Management
 Input Validation
 Asynchronous Operations
 Timer Management
+Error Handling
 Browser Storage APIs
-Error Handling (try...catch)
 Currency and Date Formatting
 📂 Project Structure
 text
@@ -75,14 +77,13 @@ bankist-banking-app/
 └── Bankist-flowchart.png
 
 ⚙️ Getting Started
-
 1. Clone the repository
-   bash
-   git clone https://github.com/negar-younesi/bankist-banking-app.git
+bash
+git clone https://github.com/negar-younesi/bankist-banking-app.git
 
-2. Navigate to the project directory
-   bash
-   cd bankist-banking-app
+2. Open the project directory
+bash
+cd bankist-banking-app
 
 3. Run the application
 
@@ -92,31 +93,31 @@ No additional dependencies or build tools are required.
 
 📱 Responsive Design
 
-Bankist provides an adapted user interface for:
+Bankist is designed to work across different screen sizes:
 
-Desktop computers
-Laptops
-Tablets
-Mobile devices
+Desktop
+Laptop
+Tablet
+Mobile
 🔒 Security Disclaimer
 
-Bankist is an educational front-end project and is not designed for real banking or financial transactions.
+Bankist is an educational front-end project and is not intended for real financial transactions.
 
-Authentication and account data are handled on the client side. Local Storage and Session Storage are not secure authentication mechanisms.
+Authentication and account data are handled on the client side. Local Storage and Session Storage do not provide secure authentication.
 
 A production banking application would require secure server-side authentication, authorization, transaction processing, and database management.
 
-🎯 Project Purpose
+🎯 Project Goals
 
-The goal of this project was to strengthen practical JavaScript development skills by building an interactive application that combines DOM manipulation, state management, asynchronous operations, financial calculations, and responsive design.
+The main goal of this project was to improve practical JavaScript development skills by building an interactive application that combines DOM manipulation, state management, asynchronous operations, financial calculations, and responsive design.
 
 🔮 Future Improvements
-Backend integration
-Secure authentication
-Database integration
-Automated testing
-Transaction search and filtering
-Improved accessibility
+Backend Integration
+Secure Authentication
+Database Integration
+Automated Testing
+Transaction Search and Filtering
+Enhanced Accessibility
 👨‍💻 Author
 
 Negar Younesi
